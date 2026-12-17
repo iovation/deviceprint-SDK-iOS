@@ -26,9 +26,9 @@ Integration Files and Requirements
 |                     |                                                                 |
 |---------------------|-----------------------------------------------------------------|
 | File                | `FraudForce.xcframework`                                        |
-| Version             | 5.9.0                                                           |
-| Required OS Version | iOS 15.0 and higher                                             |
-| Supported Devices   | iPhone SE 1st Gen & up, iPod Touch 7th Gen & up, iPad Air 2 & up|
+| Version             | 5.10.0                                                           |
+| Required OS Version | iOS 17.0 and higher                                             |
+| Supported Devices   | All iPhone and iPad models compatible with iOS 17.0 and higher |
 | Required Frameworks | CoreTelephony, Security, SystemConfiguration                    |
 | Optional Frameworks | AdSupport, CoreLocation                                         |
 
@@ -133,12 +133,18 @@ data asynchronously, and to generate a new blackbox to submit to your back-end s
         {
             return YES;
         }
+        
+        // Available as of 5.10.0. Return NO to opt-out of location collection (defaults to YES).
+    	- (BOOL)shouldEnableLocationCollection
+        {
+            return NO;
+        }
 
-3.  To generate a new blackbox, call `+blackbox`:
+4.  To generate a new blackbox, call `+blackbox`:
 
         NSString *blackbox = [FraudForce blackbox];
 
-4.  Submit the blackbox to your service. The service should then send
+5.  Submit the blackbox to your service. The service should then send
     it to TransUnion to evaluate the transaction. See the iovSample Xcode
     projects included with the download for a sample implementation.
 
@@ -329,6 +335,11 @@ class for Objective-C (iovSample) in the sample Xcode projects included in the D
 
 Changes
 -------
+### v5.10.0 ###
+* Recognition improvements.
+* Performance improvements.
+* New ability to enable/disable location collection.
+* Removed `stop`, `suspend`, `resume`.
 ### v5.9.0 ###
 * Recognition improvements.
 * Performance improvements.
@@ -473,4 +484,4 @@ Changes
 Copyright
 ---------
 
-Copyright (c) 2010-2021 TransUnion. All rights reserved.
+Copyright (c) 2010-2026 TransUnion. All rights reserved.

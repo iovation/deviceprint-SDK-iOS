@@ -379,7 +379,7 @@
 				GCC_PREFIX_HEADER = "iovSample/iovSample-Prefix.pch";
 				GCC_TREAT_WARNINGS_AS_ERRORS = NO;
 				INFOPLIST_FILE = "iovSample/iovSample-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -388,7 +388,7 @@
 					"$(inherited)",
 					.,
 				);
-				MARKETING_VERSION = 5.9.0;
+				MARKETING_VERSION = 5.10.0;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.transunion.iovSampleObjC;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -417,7 +417,7 @@
 				GCC_PREFIX_HEADER = "iovSample/iovSample-Prefix.pch";
 				GCC_TREAT_WARNINGS_AS_ERRORS = NO;
 				INFOPLIST_FILE = "iovSample/iovSample-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -426,7 +426,7 @@
 					"$(inherited)",
 					.,
 				);
-				MARKETING_VERSION = 5.9.0;
+				MARKETING_VERSION = 5.10.0;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = com.transunion.iovSampleObjC;
 				PRODUCT_NAME = "$(TARGET_NAME)";

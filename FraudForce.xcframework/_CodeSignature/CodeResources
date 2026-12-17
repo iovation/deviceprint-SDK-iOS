@@ -18,15 +18,15 @@
 		</data>
 		<key>ios-arm64/FraudForce.framework/FraudForce</key>
 		<data>
-		B9VchQV1toosLGTjKlgw6cZI6kQ=
+		MP2R/2Ncxev0ydsEzNWHYJBrB6o=
 		</data>
 		<key>ios-arm64/FraudForce.framework/Headers/FraudForce.h</key>
 		<data>
-		FqHse65U/Q12ny55G4APw7KPpzY=
+		dEgZMzXXDEF+UlzoHGw3OtKBqvw=
 		</data>
 		<key>ios-arm64/FraudForce.framework/Info.plist</key>
 		<data>
-		HOUOxFdjQ7i/HSk4syHB70nSS8Y=
+		LndXXTujeekDVZenef3cvlaq61k=
 		</data>
 		<key>ios-arm64/FraudForce.framework/Modules/module.modulemap</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64/FraudForce.framework/_CodeSignature/CodeResources</key>
 		<data>
-		gSu5U6eAdRBbCzX7fzcLoZ7lCLA=
+		onNCprOeEoPkYMgZ1B1pfQG7Hn8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/DigiCertGlobalRootG2.der</key>
 		<data>
@@ -54,15 +54,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/FraudForce</key>
 		<data>
-		xJWWrTDB4WIROYgmUoacG1oKcy4=
+		Qu5auDtPpRvMhzcgHrlImjYaeAY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Headers/FraudForce.h</key>
 		<data>
-		FqHse65U/Q12ny55G4APw7KPpzY=
+		dEgZMzXXDEF+UlzoHGw3OtKBqvw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Info.plist</key>
 		<data>
-		gGhmpfS3EYJnHIDMMRObn6ryOIk=
+		8zMuEc3CdIUPSwQ6Uej4IkRa6Os=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Modules/module.modulemap</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/_CodeSignature/CodeResources</key>
 		<data>
-		r+lH6K1on36jepDJd+nTXCqLpyM=
+		IqdmtJgUvQd7yjzHCG0PzAteKv8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -104,21 +104,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SEcIVp/8tz3PQoEoCZaejN9UScXK+WK9leDkTfEw6Xk=
+			NT93jTw+MaXiXBiDRa64K8xC8OZ7C+jrZ/WWpUg7vYQ=
 			</data>
 		</dict>
 		<key>ios-arm64/FraudForce.framework/Headers/FraudForce.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Oo05r+3SoQ0jzPAh12OCsZgzvRXdbjhhYN7FZ/W+sUU=
+			unmuIbWfSkO7eQTDciGO7FnQNAWHMRke0OCTL2ScMoM=
 			</data>
 		</dict>
 		<key>ios-arm64/FraudForce.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6HICtoGxdxGu5ByD/tyIe1HsJvH/L5NktOIjEE31sTo=
+			mmehXDjCQIJ6EaljIIe8MydjTT5kPm0sD9iSmApRjLA=
 			</data>
 		</dict>
 		<key>ios-arm64/FraudForce.framework/Modules/module.modulemap</key>
@@ -139,7 +139,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b27QuGEcRPTv/Ju4W4vYZOvWg3nBUpTRI9azjfyM3fE=
+			oBEsRPc4VuYtSjMCWFfVn2GBvxAj+HDOVf3qQYydAAM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/DigiCertGlobalRootG2.der</key>
@@ -167,21 +167,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oT+xwBORGeNLF+SscAks79XngiExowlQX9aYG3ZrJQk=
+			Tv5z5zcHARDTfO0Zp3YaQMulrdhZsdVxmvFn3lnNMU0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Headers/FraudForce.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Oo05r+3SoQ0jzPAh12OCsZgzvRXdbjhhYN7FZ/W+sUU=
+			unmuIbWfSkO7eQTDciGO7FnQNAWHMRke0OCTL2ScMoM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TgUX3+bTlWkOHO2nvcqlsIG6yzYGHAc2mLKJ8tU2wac=
+			pSNQTgHDCjZgN17ppcpRUTR+Dj3DvoPZm6xC+p4P040=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FraudForce.framework/Modules/module.modulemap</key>
@@ -202,7 +202,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jeR9ItcWq98RDiR/rIqx2RW++vkf/mgoKZBJTViuzu0=
+			sXZ6pjWRTKE2HEQdFUwiYN9n+K0VBEf9I3oDKt3cXQw=
 			</data>
 		</dict>
 	</dict>

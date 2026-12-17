@@ -20,7 +20,7 @@
  * transmitted to your servers to be used in a reputation check (for example a
  * @p CheckTransactionDetails call).
  *
- * @version 5.9.0
+ * @version 5.10.0
  * @copyright 2010-2021 iovation, Inc. All rights reserved.
  *
  * iovation hereby grants to Client a nonexclusive, limited, non-transferable,
@@ -74,63 +74,6 @@
 + (void)startAfterDelay:(NSTimeInterval)delay;
 
 /*!
- * Stops the device inspector and returns. This cancels all currently-running
- * inspection jobs, if any. It may take a little time for the jobs to stop,
- * although this method returns without waiting.
- *
- * You should not normally need to call this method, as FraudForce listens
- * for @p UIApplicationDidEnterBackgroundNotification notfications in order to
- * keep itself running in the background long enough to finish its current jobs.
- * If you would rather it didn't finish its tasks in the background, you may
- * call this method in @p -applicationWillResignActive:.
- * 
- * @code
- * - (void)applicationWillResignActive:(UIApplication *)app
- * {
- *     [FraudForce stop];
- * }
- * @endcode
- *
- * @since v4.0.0
- *
- */
-+ (void)stop __attribute__((deprecated("discrete control of device inspector is unnecessary, stop will be removed in the v5.10.0 release")));
-
-/*!
- * Suspends the device inspector and returns. Calling this method prevents
- * FraudForce from starting any new jobs, but already executing jobs
- * continue to execute. Consider calling this method when your application
- * needs to perform an intensive operation and requires minimal resource
- * contention.
- *
- * @code
- * [FraudForce suspend];
- * expensiveOperation();
- * [FraudForce resume];
- * @endcode
- *
- * @since v4.0.0
- *
- */
-+ (void)suspend __attribute__((deprecated("discrete control of device inspector is unnecessary, suspend will be removed in the v5.10.0 release")));
-
-/*!
- * Resumes a suspended device inspector and returns. Call this method after
- * @p +suspend has been called, and after the completion of a resource-intensive
- * operation.
- *
- * @code
- * [FraudForce suspend];
- * expensiveOperation();
- * [FraudForce resume];
- * @endcode
- *
- * @since v4.0.0
- *
- */
-+ (void)resume __attribute__((deprecated("discrete control of device inspector is unnecessary, resume will be removed in the v5.10.0 release")));
-
-/*!
  * Install a delegate object that is queried to determine certain behaviors of 
  * the FraudForce SDK. Setting a delegate is optional. Sensible defaults will be 
  * used in the absence of a delegate.
@@ -182,5 +125,16 @@
  *
  */
 - (BOOL)shouldEnableNetworkCalls;
+
+/*!
+ * Authorizes the SDK to collect location data during blackbox generation.
+ * If this method returns NO, the SDK will not collect location data.
+ * If this method is not implemented, location collection defaults to YES (provided OS permissions are granted).
+ *
+ * @since v5.10.0
+ *
+ */
+@optional
+- (BOOL)shouldEnableLocationCollection;
 
 @end
